@@ -1,0 +1,7 @@
+numpy
+pandas
+seaborn
+matplotlib
+scipy>=1.15.0
+networkx
+
